@@ -26,7 +26,6 @@ Skills: Windows and Linux deployment, Active Directory, DNS and email authentica
 | Repository | Description |
 | --- | --- |
 | [IT Support Notes](https://github.com/sangsongthong-hexterika/IT-Support-Notes) | Live domain and email setup (GitHub Pages custom domain, SPF/DKIM/DMARC), Linux fundamentals, and file transfer security testing |
-| [Active Directory Home Lab](https://github.com/sangsongthong-hexterika/ActiveDirectory-HomeLab) | Windows Server domain controller: AD DS install, DC promotion, OUs, domain users, and SMB share permissions |
 
 ### Cloud (AWS)
 
@@ -35,6 +34,7 @@ Skills: IAM users, groups and least-privilege policies, S3 access control, acces
 | Repository | Description |
 | --- | --- |
 | [AWS IAM Security](https://github.com/sangsongthong-hexterika/AWS-IAM-Security) | AWS account foundation and organization-specific IAM access models. Hospital model complete (Phase 1, 90 permission tests); four more organizations planned. |
+| [Active Directory Home Lab](https://github.com/sangsongthong-hexterika/ActiveDirectory-HomeLab) | Windows Server domain controller and domain-joined client, being rebuilt on AWS inside a VPC. The earlier local build (AD DS install, DC promotion, OUs, domain users, SMB share permissions) is documented in the repo. |
 
 ### Security (SOC, Pentest)
 
