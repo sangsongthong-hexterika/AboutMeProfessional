@@ -24,6 +24,4 @@ This is where I sort my skills into relevant categories.
 
 ---
 
-🥋 [Sports_And_Recreation](https://github.com/sangsongthong-hexterika/AboutMeProfessional/blob/main/Sports_n_Recreations/sports_n_recreation.md)
-
-*Academic expertise in Sport Science and practical foundations across combat sports, aquatic disciplines, and multisport athletic events.*
+Older material is kept in the [archive](archive/) folder.
