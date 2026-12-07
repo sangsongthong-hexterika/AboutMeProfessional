@@ -2,7 +2,7 @@
 
 👋 Hi, I'm Sangsongthong Chantaranothai.
 
-**IT Infrastructure Support, On-Prem and Cloud (AWS) | Moving into Security (SOC, Pentest)**
+## IT Infrastructure Support, On-Prem and Cloud (AWS) | Moving into Security (SOC, Pentest)
 
 I started in IT infrastructure support at a national research institute: Windows and Linux deployment, Active Directory domain join, server setup and network cabling. Since then I've carried that infrastructure work into the cloud (AWS) and I'm building toward security, from SOC investigation to penetration testing, with each lab documented on GitHub.
 
