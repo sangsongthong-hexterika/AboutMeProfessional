@@ -1,6 +1,6 @@
 # Technology Portfolio
 
-This page links together my certifications, projects, write-ups, and external technical profiles. Projects are grouped by my infrastructure base (on-prem and cloud) and the security direction I'm building toward.
+This page links together my certifications, projects, write-ups, and external technical profiles. Projects are grouped into security (SOC and pentest), cloud (AWS) and on-prem infrastructure.
 
 Each project is carried from setup through configuration and testing, with the implementation documented as I go, and is intended to become three things simultaneously:
 
