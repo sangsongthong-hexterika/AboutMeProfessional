@@ -2,13 +2,15 @@
 
 👋 Hi, I'm Sangsongthong Chantaranothai.
 
-## IT Infrastructure Support, On-Prem and Cloud (AWS) | Moving into Security (SOC, Pentest)
+## Cybersecurity Analyst | CompTIA Security+ | ISC2 CC
 
-I started in IT infrastructure support at a national research institute: Windows and Linux deployment, Active Directory domain join, server setup and network cabling. Since then I've carried that infrastructure work into the cloud (AWS) and I'm building toward security, from SOC investigation to penetration testing, with each lab documented on GitHub.
+I'm a cybersecurity analyst with a background in IT support. My projects cover Windows log investigation (SOC), AWS access control, and penetration testing, each documented on GitHub.
+
+I started in IT support at a national research institute: Windows and Linux deployment, Active Directory domain join, server setup, and network cabling.
 
 CompTIA Security+ | ISC2 CC | TryHackMe Jr. Pentester
 
-Founder of Hexterika Cyberlab, my own IT and cybersecurity services business.
+My security work is built under [Hexterika Cyberlab](https://www.hexterikacyberlab.com).
 
 This repository serves as the central hub for my professional profile. It brings together my technical portfolio, language skills, and other professional information through dedicated repositories. Each track can evolve independently while remaining connected as part of a single professional portfolio.
 
