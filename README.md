@@ -2,7 +2,7 @@
 
 👋 Hi, I'm Sangsongthong Chantaranothai.
 
-## Cybersecurity Analyst | CompTIA Security+ | ISC2 CC
+## Cybersecurity Analyst | AWS IAM | CompTIA Security+
 
 I'm a cybersecurity analyst with a background in IT support. My projects cover Windows log investigation (SOC), AWS access control, and penetration testing, each documented on GitHub.
 
